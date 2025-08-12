@@ -1,0 +1,10 @@
+[database]
+user = "abellido"
+password = "mipassword"
+host = "localhost"
+port = 5432
+dbname = "elevator_data"
+[paths]
+raw_demands = "./data/raw_demands.parquet"
+raw_standbys = "./data/raw_standbys.parquet"
+processed_data = "./data/processed_data.parquet"

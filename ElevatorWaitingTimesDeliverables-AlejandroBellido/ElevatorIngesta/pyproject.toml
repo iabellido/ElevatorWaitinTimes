@@ -1,0 +1,25 @@
+[project]
+name = "ElevatorIngesta"
+version = "0.1.0"
+dependencies = [
+    "pandas",
+    "sqlalchemy",
+    "pyarrow",
+    "psycopg2-binary",
+    "tomli",
+    "python-dotenv"
+]
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-cov"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
